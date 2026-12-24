@@ -2,7 +2,7 @@
 // Citações bíblicas traduzidas livremente da Vulgata.
 window.CENAS = [
   {
-    id: "01-promessa",
+    id: "01-promessa", w: 548, h: 1000,
     titulo: "A Promessa",
     sub: "No Éden, a primeira boa-nova",
     ref: "Gn 3,15",
@@ -15,7 +15,7 @@ window.CENAS = [
     obra: "Giovanni Battista Tiepolo, A Imaculada Conceição (1767–69), Museu do Prado"
   },
   {
-    id: "02-profetas",
+    id: "02-profetas", w: 943, h: 960,
     titulo: "Os Profetas",
     sub: "O rebento do tronco de Jessé",
     ref: "Is 7,14; 11,1",
@@ -28,7 +28,7 @@ window.CENAS = [
     obra: "Michelangelo, O profeta Isaías (1509), Capela Sistina"
   },
   {
-    id: "03-anunciacao",
+    id: "03-anunciacao", w: 1000, h: 800,
     titulo: "A Anunciação",
     sub: "O Verbo se fez carne",
     ref: "Lc 1,26-38",
@@ -41,7 +41,7 @@ window.CENAS = [
     obra: "Fra Angelico, A Anunciação (c. 1426), Museu do Prado"
   },
   {
-    id: "04-visitacao",
+    id: "04-visitacao", w: 743, h: 1000,
     titulo: "A Visitação",
     sub: "A primeira procissão do Santíssimo",
     ref: "Lc 1,39-56",
@@ -54,7 +54,7 @@ window.CENAS = [
     obra: "Philippe de Champaigne, A Visitação (1643–48)"
   },
   {
-    id: "05-jose",
+    id: "05-jose", w: 737, h: 1000,
     titulo: "O Sonho de José",
     sub: "O homem justo que obedece em silêncio",
     ref: "Mt 1,18-25",
@@ -67,7 +67,7 @@ window.CENAS = [
     obra: "Philippe de Champaigne, O sonho de São José (c. 1642–43), National Gallery, Londres"
   },
   {
-    id: "06-belem",
+    id: "06-belem", w: 1000, h: 715,
     titulo: "A Viagem a Belém",
     sub: "Não havia lugar para eles",
     ref: "Lc 2,1-5",
@@ -80,7 +80,7 @@ window.CENAS = [
     obra: "Pieter Bruegel, o Velho, O recenseamento em Belém (1566), Museus Reais de Belas-Artes, Bruxelas"
   },
   {
-    id: "07-natividade",
+    id: "07-natividade", w: 742, h: 1000,
     titulo: "O Nascimento",
     sub: "Hoje nasceu para nós o Salvador",
     ref: "Lc 2,6-7",
@@ -93,7 +93,7 @@ window.CENAS = [
     obra: "Geertgen tot Sint Jans, Natividade à noite (c. 1490), National Gallery, Londres"
   },
   {
-    id: "08-pastores",
+    id: "08-pastores", w: 1000, h: 822,
     titulo: "Os Pastores",
     sub: "Glória a Deus nas alturas",
     ref: "Lc 2,8-20",
@@ -106,7 +106,7 @@ window.CENAS = [
     obra: "Gerard van Honthorst, Adoração dos pastores (1622), Museu Wallraf-Richartz, Colônia"
   },
   {
-    id: "09-nome",
+    id: "09-nome", w: 495, h: 1000,
     titulo: "O Santo Nome de Jesus",
     sub: "Oito dias depois",
     ref: "Lc 2,21",
@@ -119,7 +119,7 @@ window.CENAS = [
     obra: "Andrea Mantegna, A Circuncisão (c. 1460–64), Galeria Uffizi, Florença"
   },
   {
-    id: "10-apresentacao",
+    id: "10-apresentacao", w: 950, h: 960,
     titulo: "A Apresentação no Templo",
     sub: "Luz para iluminar as nações",
     ref: "Lc 2,22-38",
@@ -132,7 +132,7 @@ window.CENAS = [
     obra: "Giotto, A Apresentação no Templo (c. 1305), Capela dos Scrovegni, Pádua"
   },
   {
-    id: "11-magos",
+    id: "11-magos", w: 1000, h: 633,
     titulo: "Os Magos",
     sub: "Vimos a sua estrela no Oriente",
     ref: "Mt 2,1-12",
@@ -145,7 +145,7 @@ window.CENAS = [
     obra: "Gentile da Fabriano, Adoração dos Magos (1423), Galeria Uffizi, Florença"
   },
   {
-    id: "12-egito",
+    id: "12-egito", w: 961, h: 1000,
     titulo: "A Fuga para o Egito",
     sub: "E os Santos Inocentes",
     ref: "Mt 2,13-18",
@@ -158,7 +158,7 @@ window.CENAS = [
     obra: "Fra Angelico, A fuga para o Egito (c. 1451–52), Museu de São Marcos, Florença"
   },
   {
-    id: "13-nazare",
+    id: "13-nazare", w: 1000, h: 750,
     titulo: "A Casa de Nazaré",
     sub: "Crescia em sabedoria e graça",
     ref: "Lc 2,39-52",
