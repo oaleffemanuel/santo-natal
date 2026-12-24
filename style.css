@@ -12,6 +12,9 @@ h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.1}
 .kicker{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--ouro);font-weight:500}
 .leve{color:var(--suave)}
 [hidden]{display:none!important}
+p,blockquote,li{text-wrap:pretty}
+h1,h2,h3,.centro p,.leve,.nota,.cena-num{text-wrap:balance}
+.linha{display:inline-block}
 
 /* PALCO E PASSOS */
 #palco{position:fixed;inset:0}
