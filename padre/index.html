@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <base href="../">
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
 <script>window.MODO="padre";</script>
 </head>
 <body>
@@ -123,7 +123,7 @@
 
   <article id="p-kalenda" class="bloco">
     <h3>Proclamação do Natal</h3>
-    <p class="nota">Texto tradicional do Martirológio Romano, cantado na Vigília do Natal. Tradução livre.</p>
+    <p class="nota">Texto tradicional do Martirológio Romano (forma de 1962), cantado na Vigília do Natal. O Martirológio atual traz um texto revisto. Tradução livre.</p>
     <div class="alterna" role="tablist">
       <button class="on" data-alvo="kal-pt" role="tab">Português</button>
       <button data-alvo="kal-la" role="tab">Latim</button>
@@ -164,7 +164,7 @@
 
   <article id="p-noveritis" class="bloco">
     <h3>Anúncio das festas móveis de 2027</h3>
-    <p class="nota">Proclamado na Epifania, depois do Evangelho, segundo o costume antigo. Datas de 2027 já calculadas.</p>
+    <p class="nota">Proclamado na Epifania, depois do Evangelho. Texto da forma tradicional, com as datas de 2027 já calculadas.</p>
     <div class="alterna" role="tablist">
       <button class="on" data-alvo="nov-pt" role="tab">Português</button>
       <button data-alvo="nov-la" role="tab">Latim</button>
@@ -191,49 +191,57 @@
   </article>
 
   <article id="p-calendario" class="bloco">
-    <h3>Tempo do Natal 2026–2027</h3>
+    <h3>Calendário do Natal 2026–2027</h3>
     <div class="alterna" role="tablist">
       <button class="on" data-alvo="cal-no" role="tab">Calendário atual (Brasil)</button>
       <button data-alvo="cal-ve" role="tab">Calendário de 1962</button>
     </div>
     <ul id="cal-no" class="calendario">
-      <li><b>24/12 qui</b>Vigília do Natal</li>
-      <li class="sol"><b>25/12 sex</b>Natal do Senhor <i>Solenidade</i></li>
-      <li><b>26/12 sáb</b>Santo Estêvão, protomártir</li>
-      <li class="fes"><b>27/12 dom</b>Sagrada Família <i>Festa (S. João não se celebra)</i></li>
-      <li><b>28/12 seg</b>Santos Inocentes</li>
-      <li><b>29/12 ter</b>5º dia da Oitava (S. Tomás Becket, mem. fac.)</li>
+      <li class="cab">Tempo do Natal (25/12 a 10/01)</li>
+      <li><b>24/12 qui</b>Vigília do Natal <i>Último dia do Advento; à tarde, Missa da Vigília</i></li>
+      <li class="sol"><b>25/12 sex</b>Natal do Senhor <i>Solenidade com oitava. Missas da Noite, da Aurora e do Dia</i></li>
+      <li><b>26/12 sáb</b>Santo Estêvão, protomártir <i>Festa</i></li>
+      <li class="fes"><b>27/12 dom</b>Sagrada Família <i>Festa (São João não se celebra neste ano)</i></li>
+      <li><b>28/12 seg</b>Santos Inocentes, mártires <i>Festa</i></li>
+      <li><b>29/12 ter</b>5º dia da Oitava <i>S. Tomás Becket, memória facultativa</i></li>
       <li><b>30/12 qua</b>6º dia da Oitava</li>
-      <li><b>31/12 qui</b>7º dia da Oitava (S. Silvestre, mem. fac.) <i>Te Deum em ação de graças</i></li>
-      <li class="sol"><b>01/01 sex</b>Santa Maria, Mãe de Deus <i>Oitava do Natal, Dia Mundial da Paz, Veni Creator</i></li>
-      <li><b>02/01 sáb</b>Santos Basílio Magno e Gregório Nazianzeno</li>
-      <li class="sol"><b>03/01 dom</b>Epifania do Senhor <i>Transferida para o domingo no Brasil</i></li>
-      <li class="fes"><b>10/01 dom</b>Batismo do Senhor <i>Encerra o Tempo do Natal</i></li>
+      <li><b>31/12 qui</b>7º dia da Oitava <i>S. Silvestre, memória facultativa; Te Deum em ação de graças</i></li>
+      <li class="sol"><b>01/01 sex</b>Santa Maria, Mãe de Deus <i>Solenidade, Oitava do Natal; Dia Mundial da Paz; Veni Creator</i></li>
+      <li><b>02/01 sáb</b>Santos Basílio Magno e Gregório Nazianzeno <i>Memória</i></li>
+      <li class="sol"><b>03/01 dom</b>Epifania do Senhor <i>Solenidade, transferida para o domingo no Brasil</i></li>
+      <li><b>04 a 09/01</b>Dias do Tempo do Natal depois da Epifania</li>
+      <li class="fes"><b>10/01 dom</b>Batismo do Senhor <i>Festa; encerra o Tempo do Natal</i></li>
     </ul>
     <ul id="cal-ve" class="calendario" hidden>
+      <li class="cab">Advento</li>
       <li><b>24/12 qui</b>Vigília do Natal <i>I classe</i></li>
-      <li class="sol"><b>25/12 sex</b>Natividade de Nosso Senhor <i>I classe</i></li>
+      <li class="cab">Tempo do Natal (25/12 a 05/01)</li>
+      <li class="sol"><b>25/12 sex</b>Natividade de Nosso Senhor <i>I classe com oitava. Três Missas: da Noite, da Aurora e do Dia</i></li>
       <li><b>26/12 sáb</b>Santo Estêvão, protomártir <i>II classe</i></li>
       <li><b>27/12 dom</b>São João, Apóstolo e Evangelista <i>II classe</i></li>
       <li><b>28/12 seg</b>Santos Inocentes <i>II classe</i></li>
-      <li><b>29/12 ter</b>5º dia na Oitava (com. S. Tomás Becket)</li>
-      <li><b>30/12 qua</b>Domingo na Oitava do Natal <i>Celebrado neste dia, pois o domingo caiu em 27</i></li>
-      <li><b>31/12 qui</b>7º dia na Oitava (com. S. Silvestre)</li>
+      <li><b>29/12 ter</b>5º dia na Oitava <i>II classe; com. S. Tomás Becket</i></li>
+      <li><b>30/12 qua</b>Domingo na Oitava do Natal <i>II classe; celebrado neste dia porque o domingo caiu em 27</i></li>
+      <li><b>31/12 qui</b>7º dia na Oitava <i>II classe; com. S. Silvestre</i></li>
       <li class="sol"><b>01/01 sex</b>Oitava do Natal <i>I classe</i></li>
+      <li><b>02/01 sáb</b>Féria do Tempo do Natal <i>IV classe</i></li>
       <li class="fes"><b>03/01 dom</b>Santíssimo Nome de Jesus <i>II classe</i></li>
+      <li><b>04 e 05/01</b>Férias do Tempo do Natal <i>IV classe</i></li>
+      <li class="cab">Tempo da Epifania (06/01 a 13/01)</li>
       <li class="sol"><b>06/01 qua</b>Epifania do Senhor <i>I classe</i></li>
+      <li><b>07 a 09/01</b>Dias do Tempo da Epifania</li>
       <li class="fes"><b>10/01 dom</b>Sagrada Família <i>II classe</i></li>
-      <li><b>13/01 qua</b>Comemoração do Batismo do Senhor <i>II classe</i></li>
-      <li class="fes"><b>02/02 ter</b>Purificação de Nossa Senhora (Candelária)</li>
+      <li><b>11 e 12/01</b>Dias do Tempo da Epifania</li>
+      <li class="fes"><b>13/01 qua</b>Comemoração do Batismo do Senhor <i>II classe; encerra o Tempo da Epifania</i></li>
     </ul>
-    <p class="nota">Confira sempre o diretório litúrgico da sua diocese ou comunidade.</p>
+    <p class="nota">No calendário de 1962, o ciclo natalino se encerra em 2 de fevereiro, com a Purificação de Nossa Senhora (Candelária). Confira sempre o diretório litúrgico da sua diocese ou comunidade.</p>
   </article>
 
   
 </template>
 
-<script src="data.js?v=7"></script>
-<script src="homilia.js?v=7"></script>
-<script src="app.js?v=7"></script>
+<script src="data.js?v=8"></script>
+<script src="homilia.js?v=8"></script>
+<script src="app.js?v=8"></script>
 </body>
 </html>

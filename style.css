@@ -122,6 +122,7 @@ h1,h2,h3,.centro p,.leve,.nota,.cena-num{text-wrap:balance}
 .calendario b{font-weight:500;color:var(--ouro);grid-row:span 2;font-size:.9rem}
 .calendario i{grid-column:2;font-size:.82rem;color:var(--suave)}
 .calendario .sol{color:var(--vinho);font-weight:500}
+.calendario li.cab{display:block;background:var(--fundo2);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ouro);font-weight:500;padding:9px 14px}
 
 /* FINAL */
 [data-tipo=final]{overflow-y:auto;overscroll-behavior:contain}
