@@ -15,12 +15,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <base href="../">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 <script>window.MODO="padre";</script>
 </head>
 <body>
 
-<div id="progresso" class="progresso" aria-hidden="true"></div>
 
 <main id="palco">
 
@@ -66,11 +65,13 @@
         <p>Que o Menino encontre lugar na sua casa e no seu coração.</p>
         <p>Rezo por você. Reze por mim também.</p>
       </div>
+
       <div class="so-padre">
         <p>Padre, obrigado pelo seu sim.</p>
         <p>Neste Natal, quando tomar o Menino nas mãos no altar, lembre-se de mim.</p>
         <p>Rezo pelo senhor e pelo seu ministério.</p>
       </div>
+
       <p class="feliz">Feliz Natal!</p>
       <p class="assin">Aleff</p>
       <button class="btn vazado" data-ir="inicio">Ver de novo</button>
@@ -79,9 +80,13 @@
 </main>
 
 <nav id="controles" class="controles" aria-label="Navegação">
-  <button id="ant" aria-label="Voltar">&#8249;</button>
-  <span id="rotulo"></span>
-  <button id="prox" aria-label="Avançar">&#8250;</button>
+  <button id="ant" aria-label="Voltar"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <div class="meio">
+    <span id="rotulo"></span>
+    <span class="trilho"><span id="barra"></span></span>
+  </div>
+  <button id="arv" aria-label="Voltar à árvore"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 3.6 4 .6-2.9 2.8.7 4-3.6-1.9-3.6 1.9.7-4L6.2 7.2l4-.6z M12 15v6"/></svg></button>
+  <button id="prox" aria-label="Avançar"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
 </nav>
 
 <template id="tpl-padres">
@@ -221,7 +226,8 @@
   
 </template>
 
-<script src="data.js?v=5"></script>
-<script src="app.js?v=5"></script>
+<script src="data.js?v=6"></script>
+<script src="homilia.js?v=6"></script>
+<script src="app.js?v=6"></script>
 </body>
 </html>

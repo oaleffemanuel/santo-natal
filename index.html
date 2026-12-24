@@ -14,12 +14,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 <script>window.MODO="leigo";</script>
 </head>
 <body>
 
-<div id="progresso" class="progresso" aria-hidden="true"></div>
 
 <main id="palco">
 
@@ -65,11 +64,6 @@
         <p>Que o Menino encontre lugar na sua casa e no seu coração.</p>
         <p>Rezo por você. Reze por mim também.</p>
       </div>
-      <div class="so-padre">
-        <p>Padre, obrigado pelo seu sim.</p>
-        <p>Neste Natal, quando tomar o Menino nas mãos no altar, lembre-se de mim.</p>
-        <p>Rezo pelo senhor e pelo seu ministério.</p>
-      </div>
       <p class="feliz">Feliz Natal!</p>
       <p class="assin">Aleff</p>
       <button class="btn vazado" data-ir="inicio">Ver de novo</button>
@@ -78,149 +72,17 @@
 </main>
 
 <nav id="controles" class="controles" aria-label="Navegação">
-  <button id="ant" aria-label="Voltar">&#8249;</button>
-  <span id="rotulo"></span>
-  <button id="prox" aria-label="Avançar">&#8250;</button>
+  <button id="ant" aria-label="Voltar"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <div class="meio">
+    <span id="rotulo"></span>
+    <span class="trilho"><span id="barra"></span></span>
+  </div>
+  <button id="arv" aria-label="Voltar à árvore"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 3.6 4 .6-2.9 2.8.7 4-3.6-1.9-3.6 1.9.7-4L6.2 7.2l4-.6z M12 15v6"/></svg></button>
+  <button id="prox" aria-label="Avançar"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
 </nav>
 
-<template id="tpl-padres">
-  <article id="p-missas" class="bloco">
-    <h3>As três Missas do Natal</h3>
-    <p>A tradição, recolhida por Santo Tomás de Aquino, vê nas três Missas os três nascimentos do Verbo: o eterno, do seio do Pai, na escuridão da noite; o temporal, do seio da Virgem, ao raiar da aurora; e o espiritual, nas almas dos fiéis, à plena luz do dia.</p>
-    <div class="missas">
-      <div class="missa">
-        <p class="hora">Na noite</p>
-        <p class="intr">Dominus dixit ad me</p>
-        <p class="trad">O Senhor me disse: Tu és meu Filho, eu hoje te gerei. <span>Sl 2,7</span></p>
-        <p class="ev">Evangelho: Lc 2,1-14</p>
-      </div>
-      <div class="missa">
-        <p class="hora">Na aurora</p>
-        <p class="intr">Lux fulgebit hodie super nos</p>
-        <p class="trad">Hoje brilhará sobre nós uma luz, porque nasceu para nós o Senhor. <span>cf. Is 9,2.6</span></p>
-        <p class="ev">Evangelho: Lc 2,15-20</p>
-      </div>
-      <div class="missa">
-        <p class="hora">No dia</p>
-        <p class="intr">Puer natus est nobis</p>
-        <p class="trad">Um menino nasceu para nós, um filho nos foi dado. <span>Is 9,6</span></p>
-        <p class="ev">Evangelho: Jo 1,1-18 (1,1-14 na forma tradicional)</p>
-      </div>
-    </div>
-  </article>
 
-  <article id="p-kalenda" class="bloco">
-    <h3>Proclamação do Natal</h3>
-    <p class="nota">Texto tradicional do Martirológio Romano, cantado na Vigília do Natal. Tradução livre.</p>
-    <div class="alterna" role="tablist">
-      <button class="on" data-alvo="kal-pt" role="tab">Português</button>
-      <button data-alvo="kal-la" role="tab">Latim</button>
-    </div>
-    <div id="kal-pt" class="kalenda">
-      <p>No ano cinco mil cento e noventa e nove da criação do mundo, quando no princípio Deus criou o céu e a terra;</p>
-      <p>no ano dois mil novecentos e cinquenta e sete depois do dilúvio;</p>
-      <p>no ano dois mil e quinze do nascimento de Abraão;</p>
-      <p>no ano mil quinhentos e dez de Moisés e da saída do povo de Israel do Egito;</p>
-      <p>no ano mil e trinta e dois da unção de Davi como rei;</p>
-      <p>na sexagésima quinta semana, segundo a profecia de Daniel;</p>
-      <p>na centésima nonagésima quarta Olimpíada;</p>
-      <p>no ano setecentos e cinquenta e dois da fundação de Roma;</p>
-      <p>no ano quadragésimo segundo do império de Otaviano Augusto, estando todo o orbe em paz, na sexta idade do mundo,</p>
-      <p>Jesus Cristo, Deus eterno e Filho do eterno Pai, querendo consagrar o mundo com a sua piedosíssima vinda, concebido do Espírito Santo, e passados nove meses depois da concepção,</p>
-      <p class="rubrica">(aqui se eleva a voz e todos se ajoelham)</p>
-      <p class="clamor">nasce em Belém de Judá, da Virgem Maria, feito homem.</p>
-      <p class="rubrica">(em tom da Paixão)</p>
-      <p class="clamor">Natividade de Nosso Senhor Jesus Cristo segundo a carne.</p>
-    </div>
-    <div id="kal-la" class="kalenda" hidden lang="la">
-      <p>Anno a creatione mundi, quando in principio Deus creavit caelum et terram, quinquies millesimo centesimo nonagesimo nono;</p>
-      <p>a diluvio autem, anno bis millesimo nongentesimo quinquagesimo septimo;</p>
-      <p>a nativitate Abrahae, anno bis millesimo quintodecimo;</p>
-      <p>a Moyse et egressu populi Israel de Aegypto, anno millesimo quingentesimo decimo;</p>
-      <p>ab unctione David in regem, anno millesimo trigesimo secundo;</p>
-      <p>hebdomada sexagesima quinta, iuxta Danielis prophetiam;</p>
-      <p>Olympiade centesima nonagesima quarta;</p>
-      <p>ab urbe Roma condita, anno septingentesimo quinquagesimo secundo;</p>
-      <p>anno Imperii Octaviani Augusti quadragesimo secundo, toto Orbe in pace composito, sexta mundi aetate,</p>
-      <p>Iesus Christus, aeternus Deus aeternique Patris Filius, mundum volens adventu suo piissimo consecrare, de Spiritu Sancto conceptus, novemque post conceptionem decursis mensibus,</p>
-      <p class="rubrica">(hic vox elevatur, et omnes genua flectunt)</p>
-      <p class="clamor">in Bethlehem Iudae nascitur ex Maria Virgine factus homo.</p>
-      <p class="rubrica">(hic in tono passionis dicitur)</p>
-      <p class="clamor">Nativitas Domini nostri Iesu Christi secundum carnem.</p>
-    </div>
-  </article>
-
-  <article id="p-noveritis" class="bloco">
-    <h3>Anúncio das festas móveis de 2027</h3>
-    <p class="nota">Proclamado na Epifania, depois do Evangelho, segundo o costume antigo. Datas de 2027 já calculadas.</p>
-    <div class="alterna" role="tablist">
-      <button class="on" data-alvo="nov-pt" role="tab">Português</button>
-      <button data-alvo="nov-la" role="tab">Latim</button>
-    </div>
-    <div id="nov-pt" class="kalenda">
-      <p>Sabei, irmãos caríssimos, que, pela misericórdia de Deus, assim como nos alegramos com o Natal de Nosso Senhor Jesus Cristo, assim também vos anunciamos a alegria da Ressurreição do mesmo Salvador nosso.</p>
-      <p>No dia <b>10 de fevereiro</b> será a Quarta-feira de Cinzas e o início do jejum da sacratíssima Quaresma.</p>
-      <p>No dia <b>28 de março</b> celebrareis com alegria a santa Páscoa de Nosso Senhor Jesus Cristo.</p>
-      <p>No dia <b>6 de maio</b> será a Ascensão de Nosso Senhor Jesus Cristo.</p>
-      <p>No dia <b>16 de maio</b>, a festa de Pentecostes.</p>
-      <p>No dia <b>27 de maio</b>, a festa do Santíssimo Corpo de Cristo.</p>
-      <p>No dia <b>28 de novembro</b>, o primeiro Domingo do Advento de Nosso Senhor Jesus Cristo, a quem é dada a honra e a glória pelos séculos dos séculos. Amém.</p>
-    </div>
-    <div id="nov-la" class="kalenda" hidden lang="la">
-      <p>Noveritis, fratres carissimi, quod annuente Dei misericordia, sicut de Nativitate Domini nostri Iesu Christi gavisi sumus, ita et de Resurrectione eiusdem Salvatoris nostri gaudium vobis annuntiamus.</p>
-      <p>Die <b>decima februarii</b> erit dies Cinerum, et initium ieiunii sacratissimae Quadragesimae.</p>
-      <p>Die <b>vigesima octava martii</b> sanctum Pascha Domini nostri Iesu Christi cum gaudio celebrabitis.</p>
-      <p>Die <b>sexta maii</b> erit Ascensio Domini nostri Iesu Christi.</p>
-      <p>Die <b>decima sexta maii</b> festum Pentecostes.</p>
-      <p>Die <b>vigesima septima maii</b> festum sanctissimi Corporis Christi.</p>
-      <p>Die <b>vigesima octava novembris</b> Dominica prima Adventus Domini nostri Iesu Christi, cui est honor et gloria, in saecula saeculorum. Amen.</p>
-    </div>
-    <p class="nota">No Brasil, a Ascensão é transferida para o domingo, 9 de maio. Na forma tradicional, a Septuagésima cai em 24 de janeiro.</p>
-  </article>
-
-  <article id="p-calendario" class="bloco">
-    <h3>Tempo do Natal 2026–2027</h3>
-    <div class="alterna" role="tablist">
-      <button class="on" data-alvo="cal-no" role="tab">Calendário atual (Brasil)</button>
-      <button data-alvo="cal-ve" role="tab">Calendário de 1962</button>
-    </div>
-    <ul id="cal-no" class="calendario">
-      <li><b>24/12 qui</b>Vigília do Natal</li>
-      <li class="sol"><b>25/12 sex</b>Natal do Senhor <i>Solenidade</i></li>
-      <li><b>26/12 sáb</b>Santo Estêvão, protomártir</li>
-      <li class="fes"><b>27/12 dom</b>Sagrada Família <i>Festa (S. João não se celebra)</i></li>
-      <li><b>28/12 seg</b>Santos Inocentes</li>
-      <li><b>29/12 ter</b>5º dia da Oitava (S. Tomás Becket, mem. fac.)</li>
-      <li><b>30/12 qua</b>6º dia da Oitava</li>
-      <li><b>31/12 qui</b>7º dia da Oitava (S. Silvestre, mem. fac.) <i>Te Deum em ação de graças</i></li>
-      <li class="sol"><b>01/01 sex</b>Santa Maria, Mãe de Deus <i>Oitava do Natal, Dia Mundial da Paz, Veni Creator</i></li>
-      <li><b>02/01 sáb</b>Santos Basílio Magno e Gregório Nazianzeno</li>
-      <li class="sol"><b>03/01 dom</b>Epifania do Senhor <i>Transferida para o domingo no Brasil</i></li>
-      <li class="fes"><b>10/01 dom</b>Batismo do Senhor <i>Encerra o Tempo do Natal</i></li>
-    </ul>
-    <ul id="cal-ve" class="calendario" hidden>
-      <li><b>24/12 qui</b>Vigília do Natal <i>I classe</i></li>
-      <li class="sol"><b>25/12 sex</b>Natividade de Nosso Senhor <i>I classe</i></li>
-      <li><b>26/12 sáb</b>Santo Estêvão, protomártir <i>II classe</i></li>
-      <li><b>27/12 dom</b>São João, Apóstolo e Evangelista <i>II classe</i></li>
-      <li><b>28/12 seg</b>Santos Inocentes <i>II classe</i></li>
-      <li><b>29/12 ter</b>5º dia na Oitava (com. S. Tomás Becket)</li>
-      <li><b>30/12 qua</b>Domingo na Oitava do Natal <i>Celebrado neste dia, pois o domingo caiu em 27</i></li>
-      <li><b>31/12 qui</b>7º dia na Oitava (com. S. Silvestre)</li>
-      <li class="sol"><b>01/01 sex</b>Oitava do Natal <i>I classe</i></li>
-      <li class="fes"><b>03/01 dom</b>Santíssimo Nome de Jesus <i>II classe</i></li>
-      <li class="sol"><b>06/01 qua</b>Epifania do Senhor <i>I classe</i></li>
-      <li class="fes"><b>10/01 dom</b>Sagrada Família <i>II classe</i></li>
-      <li><b>13/01 qua</b>Comemoração do Batismo do Senhor <i>II classe</i></li>
-      <li class="fes"><b>02/02 ter</b>Purificação de Nossa Senhora (Candelária)</li>
-    </ul>
-    <p class="nota">Confira sempre o diretório litúrgico da sua diocese ou comunidade.</p>
-  </article>
-
-  
-</template>
-
-<script src="data.js?v=5"></script>
-<script src="app.js?v=5"></script>
+<script src="data.js?v=6"></script>
+<script src="app.js?v=6"></script>
 </body>
 </html>

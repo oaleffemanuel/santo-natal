@@ -24,8 +24,8 @@
             <p class="cena-num">${i + 1} de ${N}</p>
             <h3>${c.titulo}</h3>
             <blockquote>«${c.citacao}»<cite>${c.ref}</cite></blockquote>
-            <p class="comenta so-leigo">${c.leigo}</p>
-            <p class="comenta so-padre"><b>Para a homilia</b>${c.padre}</p>
+            <p class="comenta">${c.leigo}</p>
+            ${modoPadre ? `<p class="comenta homilia"><b>Para a homilia</b>${(window.HOMILIA || {})[c.id] || ""}</p>` : ""}
             <p class="meta">Na liturgia: ${c.liturgia}<br>${c.obra}</p>
           </div>
         </article>
@@ -33,7 +33,8 @@
   });
 
   /* ---------- MATERIAL DOS PADRES ---------- */
-  $$("article", $("#tpl-padres").content).forEach(art => {
+  const tplPadres = $("#tpl-padres");
+  if (modoPadre && tplPadres) $$("article", tplPadres.content).forEach(art => {
     const sec = document.createElement("section");
     sec.className = "passo";
     sec.dataset.tipo = "altar";
@@ -92,7 +93,6 @@
   function montaPassos() {
     passos = $$(".passo", palco).filter(p => p.dataset.tipo !== "altar" || modoPadre);
     $$(".passo", palco).forEach(p => { if (!passos.includes(p)) p.classList.remove("on", "antes"); });
-    $("#progresso").innerHTML = passos.slice(iArvore()).map(() => "<i></i>").join("");
   }
   function carregaImg(p) {
     const img = p && $("img[data-src]", p);
@@ -105,7 +105,7 @@
     const p = passos[i], tipo = p.dataset.tipo, ia = iArvore();
     carregaImg(p); carregaImg(passos[i + 1]);
     document.body.classList.toggle("com-controles", i >= ia);
-    $$("#progresso i").forEach((el, k) => el.classList.toggle("feito", k <= i - ia));
+    $("#barra").style.width = `${((i - ia) / (passos.length - 1 - ia)) * 100}%`;
     if (tipo === "arvore") requestAnimationFrame(() => $("#tronco-wrap").classList.add("viva"));
     if (tipo === "cena") $(`.med[data-i="${p.dataset.i}"]`).classList.add("visto");
     $$(".bloco-tela, .cena-texto", p).forEach(el => el.scrollTop = 0);
@@ -121,6 +121,7 @@
   $$('[data-ir="inicio"]').forEach(b => b.addEventListener("click", () => vai(iArvore())));
   $("#prox").addEventListener("click", () => vai(atual + 1));
   $("#ant").addEventListener("click", () => vai(atual - 1));
+  $("#arv").addEventListener("click", () => vai(iArvore()));
   addEventListener("keydown", e => {
     if (!document.body.classList.contains("com-controles")) return;
     if (e.key === "ArrowRight") vai(atual + 1);

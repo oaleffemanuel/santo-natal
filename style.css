@@ -2,7 +2,7 @@
   --fundo:#fff; --fundo2:#f8f6f1; --tinta:#1d1a16; --suave:#736a5e; --linha:#ebe5da;
   --ouro:#b08a3e; --ouro-claro:#dcc48d; --vinho:#7a1f24;
   --serif:"EB Garamond",Georgia,serif; --display:"Cormorant Garamond",Georgia,serif;
-  --topo:calc(28px + env(safe-area-inset-top)); --base:calc(76px + env(safe-area-inset-bottom));
+  --topo:calc(14px + env(safe-area-inset-top)); --base:calc(92px + env(safe-area-inset-bottom));
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%;overflow:hidden;background:var(--fundo)}
@@ -133,16 +133,26 @@ h1,h2,h3,.centro p,.leve,.nota,.cena-num{text-wrap:balance}
 .feliz{font-family:var(--display);font-style:italic;font-size:2.2rem!important;color:var(--vinho);margin-top:24px!important}
 .assin{color:var(--suave);margin-bottom:34px}
 
-/* PROGRESSO E CONTROLES */
-.progresso{position:fixed;z-index:10;top:calc(12px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);width:min(560px,calc(100% - 32px));display:flex;gap:4px;opacity:0;transition:opacity .3s}
-.com-controles .progresso{opacity:1}
-.progresso i{flex:1;height:3px;border-radius:3px;background:var(--linha);transition:background .3s}
-.progresso i.feito{background:var(--ouro)}
-.controles{position:fixed;z-index:10;left:0;right:0;bottom:0;height:var(--base);padding:0 18px env(safe-area-inset-bottom);display:flex;align-items:center;justify-content:space-between;max-width:620px;margin:0 auto;opacity:0;pointer-events:none;transition:opacity .3s}
-.com-controles .controles{opacity:1;pointer-events:auto}
-.controles button{width:50px;height:50px;border-radius:50%;border:1px solid var(--linha);font-size:1.9rem;line-height:1;color:var(--tinta);background:#fff;transition:border-color .2s}
-.controles button:hover{border-color:var(--ouro)}
-.controles button:disabled{opacity:.25}
-#rotulo{font-size:.85rem;color:var(--suave);letter-spacing:.06em}
+/* NAVBAR LIQUID GLASS */
+.controles{position:fixed;z-index:10;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translate(-50%,24px);width:min(440px,calc(100% - 28px));height:62px;padding:7px;display:flex;align-items:center;gap:6px;border-radius:999px;
+  background:linear-gradient(135deg,rgba(255,255,255,.62),rgba(255,255,255,.28));
+  backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);
+  border:1px solid rgba(255,255,255,.75);
+  box-shadow:0 10px 34px rgba(40,30,10,.16),0 2px 6px rgba(40,30,10,.06),inset 0 1px 0 rgba(255,255,255,.95),inset 0 -1px 0 rgba(176,138,62,.12);
+  opacity:0;pointer-events:none;transition:opacity .35s,transform .45s cubic-bezier(.2,.9,.3,1.2)}
+.controles::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(120% 90% at 30% 0%,rgba(255,255,255,.55),rgba(255,255,255,0) 55%)}
+.com-controles .controles{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
+.controles button{position:relative;flex:0 0 48px;height:48px;border-radius:50%;display:grid;place-items:center;color:var(--tinta);background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.8);box-shadow:inset 0 1px 0 #fff,0 1px 3px rgba(40,30,10,.08);transition:transform .15s,background .2s}
+.controles button:active{transform:scale(.92)}
+.controles button:hover{background:rgba(255,255,255,.85)}
+.controles button:disabled{opacity:.3;pointer-events:none}
+.controles svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+#prox{background:var(--tinta);color:#fff;border-color:var(--tinta);box-shadow:0 4px 12px rgba(29,26,22,.25)}
+#prox:hover{background:#000}
+#arv svg{stroke:var(--ouro)}
+.meio{position:relative;flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:6px;padding:0 6px}
+#rotulo{font-size:.84rem;color:var(--tinta);letter-spacing:.05em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.trilho{width:100%;max-width:150px;height:3px;border-radius:3px;background:rgba(176,138,62,.18);overflow:hidden}
+#barra{display:block;height:100%;width:0;background:var(--ouro);border-radius:3px;transition:width .45s ease}
 
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}}
