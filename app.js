@@ -10,9 +10,8 @@
   const nome = (params.get("para") || "").trim().slice(0, 40);
   if (nome) { $("#nome").textContent = nome; $("#nome").hidden = false; document.title = `Feliz Natal, ${nome}`; }
 
-  // Modo padre (?padre=1 ou ?padre=0 pula a pergunta)
-  let modoPadre = params.get("padre") === "1";
-  if (params.has("padre")) $('[data-tipo="quiz"]').remove();
+  // Modo padre: definido pelo link (/padre/)
+  const modoPadre = window.MODO === "padre";
   document.body.classList.toggle("modo-padre", modoPadre);
 
   /* ---------- CENAS ---------- */
@@ -120,12 +119,6 @@
 
   $$('[data-ir="proximo"]').forEach(b => b.addEventListener("click", () => vai(atual + 1)));
   $$('[data-ir="inicio"]').forEach(b => b.addEventListener("click", () => vai(iArvore())));
-  $$("[data-padre]").forEach(b => b.addEventListener("click", () => {
-    modoPadre = b.dataset.padre === "1";
-    document.body.classList.toggle("modo-padre", modoPadre);
-    montaPassos();
-    vai(iArvore());
-  }));
   $("#prox").addEventListener("click", () => vai(atual + 1));
   $("#ant").addEventListener("click", () => vai(atual - 1));
   addEventListener("keydown", e => {
