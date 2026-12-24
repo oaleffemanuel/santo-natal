@@ -3,66 +3,97 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Feliz e Santo Natal</title>
-<meta name="description" content="Uma Árvore de Jessé para rezar o Natal: da promessa no Éden à casa de Nazaré.">
-<meta property="og:title" content="Feliz e Santo Natal">
-<meta property="og:description" content="Se você recebeu este link, é porque eu te considero muito. Isto foi feito para você.">
+<title>Feliz Natal</title>
+<meta name="description" content="Se você recebeu este link, é porque eu te considero muito. Isso foi feito pra você.">
+<meta property="og:title" content="Feliz Natal">
+<meta property="og:description" content="Se você recebeu este link, é porque eu te considero muito. Isso foi feito pra você.">
 <meta property="og:image" content="https://oaleffemanuel.github.io/santo-natal/img/og.jpg">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%23b08a3e' d='M50 2l10 36 38 12-38 12-10 36-10-36L2 50l38-12z'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<nav id="barra" class="barra" aria-label="Navegação">
-  <a href="#arvore">Árvore</a>
-  <a href="#cenas">Cronologia</a>
-  <a href="#padres">Sacerdotes</a>
-  <a href="#carta">Carta</a>
-  <span id="progresso-barra" class="progresso-barra" aria-hidden="true"></span>
-</nav>
+<div id="progresso" class="progresso" aria-hidden="true"></div>
 
-<header id="inicio" class="inicio">
-  <svg class="estrela" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4l8.5 34L94 50 58.5 62 50 96l-8.5-34L6 50l35.5-12z"/></svg>
-  <p class="kicker">Natal de 2026</p>
-  <h1>Feliz e Santo Natal</h1>
-  <p id="nome" class="nome" hidden></p>
-  <div class="dedicatoria">
-    <p>Se você recebeu este link, é porque eu te considero muito.</p>
-    <p>Isto foi feito para você, com carinho e oração.</p>
-    <p class="aproveite">Aproveite.</p>
-    <p class="assin">Aleff</p>
-  </div>
-  <a href="#arvore" class="comecar">Começar</a>
-</header>
+<main id="palco">
 
-<main>
-  <section id="arvore" class="secao">
-    <p class="kicker">A Árvore de Jessé</p>
-    <h2>Da promessa à casa de Nazaré</h2>
-    <p class="intro">«Sairá um rebento do tronco de Jessé» (Is 11,1). Cada enfeite é um passo que Deus deu até nós. Toque em um deles para ir direto à cena, ou role a página e siga a ordem.</p>
-    <div id="tronco-wrap">
-      <svg id="vinha" viewBox="0 0 400 760" aria-hidden="true"></svg>
-      <svg class="estrela estrela-topo" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4l8.5 34L94 50 58.5 62 50 96l-8.5-34L6 50l35.5-12z"/></svg>
-      <div id="medalhoes"></div>
+  <section class="passo" data-tipo="abertura">
+    <div class="centro">
+      <svg class="estrela" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4l8.5 34L94 50 58.5 62 50 96l-8.5-34L6 50l35.5-12z"/></svg>
+      <h1>Feliz Natal</h1>
+      <p id="nome" class="nome" hidden></p>
+      <div class="dedicatoria">
+        <p>Se você recebeu este link, é porque eu te considero muito.</p>
+        <p>Isso foi feito pra você.</p>
+        <p class="aproveite">Aproveite.</p>
+      </div>
+      <button class="btn" data-ir="proximo">Abrir</button>
     </div>
   </section>
 
-  <section id="cenas" class="secao" aria-label="Cronologia do Natal">
-    <p class="kicker">Cronologia do Natal</p>
-    <h2>Os passos de Deus até nós</h2>
-    <p class="intro">Treze cenas, na ordem em que os Evangelhos as contam, cada uma com a Palavra, uma breve meditação e o dia em que a Igreja a celebra.</p>
-    <div id="lista-cenas"></div>
+  <section class="passo" data-tipo="quiz">
+    <div class="centro">
+      <p class="kicker">Antes de começar</p>
+      <h2>Você é padre?</h2>
+      <p class="leve">Preparei uma versão especial para os sacerdotes.</p>
+      <div class="opcoes">
+        <button class="btn" data-padre="1">Sim, sou padre</button>
+        <button class="btn vazado" data-padre="0">Não</button>
+      </div>
+    </div>
   </section>
 
-  <section id="padres" class="secao" aria-label="Para os sacerdotes">
-    <p class="kicker">Para os sacerdotes</p>
-    <h2>Subsídios para o altar</h2>
-    <p class="intro">Para os amigos padres, um pequeno auxílio para estes dias: as três Missas, a Proclamação do Natal, o anúncio das festas móveis de 2027 e o calendário do Tempo do Natal nas duas formas do Rito Romano.</p>
+  <section class="passo" data-tipo="arvore">
+    <div class="arvore-tela">
+      <div class="arvore-texto">
+        <p class="kicker">A Árvore de Jessé</p>
+        <h2>13 cenas do Natal</h2>
+        <p class="leve">Da promessa no Éden até Nazaré. Toque em um enfeite ou siga em frente.</p>
+      </div>
+      <div class="arvore-area">
+        <div id="tronco-wrap">
+          <svg id="vinha" viewBox="0 0 400 760" aria-hidden="true"></svg>
+          <svg class="estrela estrela-topo" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4l8.5 34L94 50 58.5 62 50 96l-8.5-34L6 50l35.5-12z"/></svg>
+          <div id="medalhoes"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- cenas e material dos padres entram aqui pelo app.js -->
+
+  <section class="passo" data-tipo="final">
+    <div class="centro carta">
+      <svg class="estrela" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4l8.5 34L94 50 58.5 62 50 96l-8.5-34L6 50l35.5-12z"/></svg>
+      <div class="so-leigo">
+        <p>Obrigado por ter chegado até aqui.</p>
+        <p>Que o Menino encontre lugar na sua casa e no seu coração.</p>
+        <p>Rezo por você. Reze por mim também.</p>
+      </div>
+      <div class="so-padre">
+        <p>Padre, obrigado pelo seu sim.</p>
+        <p>Neste Natal, quando tomar o Menino nas mãos no altar, lembre-se de mim.</p>
+        <p>Rezo pelo senhor e pelo seu ministério.</p>
+      </div>
+      <p class="feliz">Feliz Natal!</p>
+      <p class="assin">Aleff</p>
+      <button class="btn vazado" data-ir="inicio">Ver de novo</button>
+    </div>
+  </section>
+</main>
+
+<nav id="controles" class="controles" aria-label="Navegação">
+  <button id="ant" aria-label="Voltar">&#8249;</button>
+  <span id="rotulo"></span>
+  <button id="prox" aria-label="Avançar">&#8250;</button>
+</nav>
+
+<template id="tpl-padres">
   <article id="p-missas" class="bloco">
     <h3>As três Missas do Natal</h3>
     <p>A tradição, recolhida por Santo Tomás de Aquino, vê nas três Missas os três nascimentos do Verbo: o eterno, do seio do Pai, na escuridão da noite; o temporal, do seio da Virgem, ao raiar da aurora; e o espiritual, nas almas dos fiéis, à plena luz do dia.</p>
@@ -196,28 +227,8 @@
     <p class="nota">Confira sempre o diretório litúrgico da sua diocese ou comunidade.</p>
   </article>
 
-  <article class="bloco oracao">
-    <h3>Oração diante do presépio</h3>
-    <p>Menino Jesus, que por amor de nós quisestes nascer pobre numa gruta, recebei os nossos corações como recebestes a manjedoura. Abençoai os sacerdotes que neste Natal vos tomam nas mãos sobre o altar, e fazei deles, como de São José, guardas fiéis do vosso Corpo e da vossa Igreja. Maria, Mãe de Deus, ensinai-nos a guardar e meditar estas coisas no coração. Amém.</p>
-  </article>
-
-  </section>
-
-  <section id="carta" class="secao">
-    <p class="kicker">Uma carta</p>
-    <div class="carta">
-      <p id="carta-abre">Que alegria te escrever neste Natal.</p>
-      <p>Este ano quis te mandar algo um pouco diferente de uma imagem no WhatsApp. Montei esta pequena árvore à maneira da antiga Árvore de Jessé, que a Igreja pinta nos vitrais: cada enfeite é um passo que Deus deu até nós, da promessa no Éden à casa de Nazaré, com a Palavra e uma pintura dos mestres que rezaram com o pincel.</p>
-      <p>Percorra com calma, como quem se ajoelha diante do presépio. E que o Menino encontre em você uma casa aquecida, e não uma hospedaria sem lugar.</p>
-      <p>Rezo por você e pelos seus nestes dias santos. Lembre-se de mim também diante da manjedoura.</p>
-      <p>Feliz e Santo Natal!</p>
-      <p class="assin">Com amizade,<br>Aleff</p>
-    </div>
-    <a href="#inicio" class="voltar">Voltar ao início</a>
-  </section>
-</main>
-
-<footer class="rodape">Pinturas em domínio público, via Wikimedia Commons. Citações bíblicas em tradução livre da Vulgata.</footer>
+  
+</template>
 
 <script src="data.js"></script>
 <script src="app.js"></script>
