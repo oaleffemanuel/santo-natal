@@ -8,7 +8,7 @@
 
   // Nome (?para=Nome)
   const nome = (params.get("para") || "").trim().slice(0, 40);
-  if (nome) { $("#nome").textContent = nome; $("#nome").hidden = false; document.title = `Feliz Natal, ${nome}`; }
+  if (nome) { $("#nome").textContent = nome; $("#nome").hidden = false; $("#final-nome").textContent = `${nome},`; $("#final-nome").hidden = false; document.title = `Feliz Natal, ${nome}`; }
 
   // Modo padre: definido pelo link (/padre/)
   const modoPadre = window.MODO === "padre";

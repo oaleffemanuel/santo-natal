@@ -124,14 +124,19 @@ h1,h2,h3,.centro p,.leve,.nota,.cena-num{text-wrap:balance}
 .calendario .sol{color:var(--vinho);font-weight:500}
 
 /* FINAL */
-.carta p{font-size:1.2rem}
-.carta p+p{margin-top:6px}
-.carta .estrela{margin-bottom:22px}
+[data-tipo=final]{overflow-y:auto;overscroll-behavior:contain}
+.carta{max-width:560px}
+.carta .estrela{margin-bottom:14px}
+.carta-texto{text-align:left;margin-top:22px;padding-top:22px;border-top:1px solid var(--linha);width:100%}
+.carta-texto p{font-size:1.12rem;line-height:1.7;text-wrap:pretty}
+.carta-texto p+p{margin-top:14px}
+.final-nome{font-family:var(--display);font-style:italic;font-size:1.6rem!important;color:var(--vinho);margin-bottom:6px}
 .so-padre{display:none}
 .modo-padre .so-padre{display:block}
+.modo-padre span.so-padre{display:inline}
 .modo-padre .so-leigo{display:none}
-.feliz{font-family:var(--display);font-style:italic;font-size:2.2rem!important;color:var(--vinho);margin-top:24px!important}
-.assin{color:var(--suave);margin-bottom:34px}
+.feliz{font-family:var(--display);font-style:italic;font-size:2.3rem;line-height:1.1;color:var(--vinho);margin-top:30px}
+.assin{color:var(--suave);margin:8px 0 30px;font-size:1.05rem;line-height:1.5}
 
 /* NAVBAR LIQUID GLASS */
 .controles{position:fixed;z-index:10;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translate(-50%,24px);width:min(440px,calc(100% - 28px));height:62px;padding:7px;display:flex;align-items:center;gap:6px;border-radius:999px;
